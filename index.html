@@ -4,6 +4,7 @@
 <head>
 <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="stylesheet" href="jemdoc.css" type="text/css" />
 <title>Guangyi Liu</title>
 </head>
@@ -13,6 +14,7 @@
 <td id="layout-menu">
 <div class="menu-item"><a href="index.html" class="current">Home</a></div>
 <div class="menu-item"><a href="publications.html">Publications</a></div>
+<div class="menu-item"><a href="files/Guangyi_Liu_CV.pdf">CV</a></div>
 <div class="menu-item"><a href="services.html">Academic&nbsp;Services</a></div>
 <div class="menu-item"><a href="teaching.html">Teaching</a></div>
 <div class="menu-item"><a href="news.html">Archived&nbsp;News</a></div>
@@ -25,19 +27,108 @@
 <table class="imgtable"><tr><td>
 <img src="image/profile.jpg" alt="Photo of Guangyi Liu" width="240px" height="160px" />&nbsp;</td>
 <td align="left"><p>Guangyi Liu <br />
-Postdoctoral Research Scientist <br />
+Applied Scientist <br />
 Amazon Robotics <br />
+Ph.D. in Mechanical Engineering / Control, Lehigh University <br />
 <br />
-Email: gliu[at]lehigh[dot]edu | <a href="https://scholar.google.com/citations?user=qXEWcKYAAAAJ&amp;hl=en" target=&ldquo;blank&rdquo;>Google Scholar</a> | <a href="https://www.linkedin.com/in/guangyi-liu-517487122/" target=&ldquo;blank&rdquo;>LinkedIn</a>
+Email: <a href="mailto:bitcax1u@gmail.com" target="_blank" rel="noopener">bitcax1u@gmail.com</a> | <a href="https://scholar.google.com/citations?user=qXEWcKYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> | <a href="https://www.linkedin.com/in/guangyi-liu-517487122/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://github.com/guangyi-liu" target="_blank" rel="noopener">GitHub</a> <br />
+CV: <a href="files/Guangyi_Liu_CV.pdf" target="_blank" rel="noopener">Download Full CV (PDF)</a> | <a href="files/Guangyi_Liu_Research_Resume.pdf" target="_blank" rel="noopener">Download Research Resume (PDF)</a>
 </p>
 </td></tr></table>
 <h2>Welcome</h2>
-<p>Hi, welcome to my website! I am currently a Postdoctoral Research Scientist at <a href="https://www.amazon.science/research-areas/robotics" target=&ldquo;blank&rdquo;>Amazon Robotics</a>. 
-I obtained my Ph.D. at the <a href="https://wordpress.lehigh.edu/robotics/" target=&ldquo;blank&rdquo;>Autonomous and Intelligent Robotics (AIR) Laboratory</a>, Department of Mechanical Engineering, <a href="https://www1.lehigh.edu/" target=&ldquo;blank&rdquo;>Lehigh University</a>, working under the advisory of Prof. Nader Motee.  
+<p>Hi, welcome to my website! I am an Applied Scientist at <a href="https://www.amazon.science/research-areas/robotics" target="_blank" rel="noopener">Amazon Robotics</a>, where I develop scalable, data-driven learning and decision-making methods for complex real-world systems, with an emphasis on reinforcement learning, sequential decision-making, and robotics. 
+In robotic fulfillment, decision policies often have to be learned from historical operational data, rank tens of thousands of candidates at each decision, and remain reliable when operating conditions change. 
+My recent work addresses these problems with offline reinforcement learning built on asymmetric actor-critic architectures (NeurIPS 2026), distributionally robust multi-agent reinforcement learning (ICML 2025), and multi-objective reinforcement learning.
+</p>
+<p>I obtained my Ph.D. at the <a href="https://wordpress.lehigh.edu/robotics/" target="_blank" rel="noopener">Autonomous and Intelligent Robotics (AIR) Laboratory</a>, Department of Mechanical Engineering, <a href="https://www1.lehigh.edu/" target="_blank" rel="noopener">Lehigh University</a>, working under the advisory of Prof. Nader Motee, where my research focused on risk and robustness analysis in networked control systems and perception systems. 
 Before joining Lehigh, I obtained my B.E. degree at Beijing Institute of Technology. 
-My research interests are risk and robustness analysis in networked control systems and perception systems. 
 I served as a workshop organizer in ACC 2023 and organized five invited sessions at ACC 2023 - 2026.
 </p>
+<h2>Research Interests</h2>
+<ul>
+<li><p><b>Offline and data-driven reinforcement learning</b>: learning decision policies from historical data, including large-scale ranking problems with variable-size action spaces.
+</p>
+</li>
+<li><p><b>Robust and multi-agent decision-making</b>: multi-agent, distributionally robust, and multi-objective reinforcement learning under changing operating conditions.
+</p>
+</li>
+<li><p><b>Risk-aware autonomy</b>: sequential decision-making, planning, and active perception for robots, and the risk of cascading failures in networked multi-agent systems.
+</p>
+</li>
+</ul>
+<h2>Selected Research Areas</h2>
+<table class="imgtable"><tr><td>
+<img src="image/a2iql.png" alt="Diagram of storage containers before and after consolidation" width="180px" height="120px" />&nbsp;</td>
+<td align="left"><p><b>A<sup>2</sup>IQL: Adaptive Asymmetric Implicit Q Learning for Automated Warehouse Consolidation</b> (Paper: C14, NeurIPS 2026) <br />
+We apply offline reinforcement learning to large-scale warehouse consolidation, where each decision ranks tens of thousands of candidate containers. Our asymmetric actor-critic design pairs a per-candidate scoring actor with a critic over a fixed-size, order-aware summary of the induced ranking, so that policies can be learned from historical logs without online exploration. A<sup>2</sup>IQL further adapts the learned policy to a new objective from scarce target-domain data through an uncertainty-penalized Bayesian reward bonus.
+</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<img src="image/sort.jpg" alt="Robotic sortation floor" width="180px" height="120px" />&nbsp;</td>
+<td align="left"><p><b>Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping</b> (Paper: C12, ICML 2025) <br />
+We propose a Distributionally Robust Multi-Agent Reinforcement Learning (DRMARL) framework for destination-to-chute mapping in Amazon Robotics warehouses, designed to handle uncertain and dynamic package induction rates. DRMARL integrates group distributionally robust optimization (DRO) with a contextual bandit-based predictor to improve learning efficiency and ensure robust chute mapping under varying induction conditions. In simulation, DRMARL reduces package recirculation by an average of 80%.
+</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<img src="image/robotic_station.jpeg" alt="Robotic workstation with totes" width="180px" height="120px" />&nbsp;</td>
+<td align="left"><p><b>Multi-Objective Reinforcement Learning for Warehouse Optimization and Resource Allocation</b> (Paper: W1, ICML 2026 Workshop) <br />
+We develop a Multi-Objective RL framework for large-scale tote consolidation in human-robot fulfillment centers that balances competing objectives like throughput, space utilization, and capacity constraints. Using best-response versus no-regret game dynamics, our approach learns policies that trade off multiple KPIs without manual weight tuning. We provide a theoretical framework for extracting a single policy whose Lagrangian value is close to the minimax value, and demonstrate strong performance on realistic warehouse simulations.
+</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<img src="image/cascade.gif" alt="Network of agents with failed agents highlighted" width="180px" height="120px" />&nbsp;</td>
+<td align="left"><p><b>Risk Analysis and Mitigation of Cascading Failures in Networked Control Systems</b> (Papers: J1-J2, C3-C6, C8-C10, P6) <br />
+We develop comprehensive frameworks to analyze and mitigate cascading failures across diverse networked control systems, including autonomous vehicle networks and power grids. Our work quantifies how initial failures propagate through networks under communication delays and input uncertainties, revealing fundamental trade-offs between system performance and cascading risk. We introduce data-driven distributionally robust control methods that actively mitigate cascading risks while satisfying probabilistic safety constraints, applicable to multi-agent systems and wide-area control of power networks. Our recent work on time-delay multi-agent rendezvous establishes fundamental limits on the achievable risk and an incremental update law that efficiently propagates risk as new failures are detected.
+</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<img src="image/raem.gif" alt="3D scene reconstructions with and without risk-aware environment masking" width="180px" height="120px" />&nbsp;</td>
+<td align="left"><p><b>Beyond Uncertainty: Risk-Aware Active View Acquisition for Safe Robot Navigation and 3D Scene Understanding with FisherRF</b> (Papers: P5, C13) <br />
+We introduce a novel approach to enhance robot navigation safety and improve 3D scene understanding by extending beyond conventional uncertainty-based methods. Our Risk-aware Environment Masking (RaEM) framework uses coherent risk measures to prioritize safety-critical regions when selecting the next-best view, and our ICRA 2026 work couples risk-averse path refinement with next-best-view optimization on 3D Gaussian splatting maps.
+</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<img src="image/classification.jpg" alt="Team of drones classifying a map" width="180px" height="120px" />&nbsp;</td>
+<td align="left"><p><b>Robust Analysis of Multi-agent Map Classification with RNN</b> (Papers: C1-C2, P1 - P4) <br />
+For a given stable recurrent neural network (RNN) that is trained to perform a classification task using sequential inputs, we quantify explicit robustness bounds as a function of trainable weight matrices.
+</p>
+</td></tr></table>
+<h2>Recent News</h2>
+<ul>
+<li><p><b>(12/2026)</b> Our paper <a href="https://neurips.cc/virtual/2026/poster/148721" target="_blank" rel="noopener">A<sup>2</sup>IQL: Adaptive Asymmetric Implicit Q Learning for Automated Warehouse Consolidation</a> will be presented at NeurIPS 2026 in Atlanta (Poster Session 1, Wednesday, Dec 9, 10:00 AM - 1:00 PM ET, Hall C1, poster #A908).
+</p>
+</li>
+<li><p><b>(8/2026)</b> I started a new role as Applied Scientist at Amazon Robotics!
+</p>
+</li>
+<li><p><b>(7/2026)</b> Our paper <a href="https://icml.cc/virtual/2026/78126" target="_blank" rel="noopener">Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers</a> was accepted at the ICML 2026 Workshop on Reinforcement Learning from World Feedback!
+</p>
+</li>
+<li><p><b>(5/2026)</b> Our paper <a href="https://ieeexplore.ieee.org/abstract/document/11278085" target="_blank" rel="noopener">Risk of Cascading Collisions in Network of Vehicles with Delayed Communication</a> is published in IEEE Transactions on Automatic Control!
+</p>
+</li>
+<li><p><b>(4/2026)</b> Our new preprint <a href="https://arxiv.org/abs/2604.06024" target="_blank" rel="noopener">Incremental Risk Assessment for Cascading Failures in Large-Scale Multi-Agent Systems</a> is online now!
+</p>
+</li>
+<li><p><b>(3/2/2026)</b> Our new paper <a href="https://arxiv.org/abs/2602.24182" target="_blank" rel="noopener">Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers</a> is online now!
+</p>
+</li>
+<li><p><b>(1/31/2026)</b> Our recent work <a href="https://arxiv.org/abs/2510.06481" target="_blank" rel="noopener">Active Next-Best-View Optimization for Risk-Averse Path Planning</a> was accepted at ICRA 2026!
+</p>
+</li>
+<li><p><b>(1/18/2026)</b> Our invited session on &ldquo;Autonomous Risk-Aware Perception, Planning, and Control&rdquo;, co-organized with Na Li, Ufuk Topcu, Michael M. Zavlanos, and Nader Motee was accepted at ACC 2026!
+</p>
+</li>
+</ul>
+<h2>Experience</h2>
+<ul>
+<li><p><b>Applied Scientist</b>, Amazon Robotics, Aug 2026 - present
+</p>
+</li>
+<li><p><b>Postdoctoral Research Scientist</b>, Amazon Robotics, Aug 2024 - Aug 2026
+</p>
+</li>
+</ul>
 <h2>Education</h2>
 <ul>
 <li><p><b>Ph.D. in Mechanical Engineering</b>, Lehigh University, 2024
@@ -50,37 +141,29 @@ I served as a workshop organizer in ACC 2023 and organized five invited sessions
 </p>
 </li>
 </ul>
-<h2>Media</h2>
-<ul>
-<li><p><a href="https://engineering.lehigh.edu/news/article/innovative-algorithms-safer-robot-perception" target=&ldquo;blank&rdquo;>&ldquo;Innovative algorithms for safer robot perception&rdquo;</a> interviewed by P.C. Rossin College of Engineering and Applied Science, Lehigh University. 
-</p>
-</li>
-</ul>
-<h2>Recent News</h2>
-<ul>
-<li><p><b>(3/2/2026)</b> Our new paper <a href="https://arxiv.org/abs/2602.24182" target=&ldquo;blank&rdquo;>Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers</a> is online now!
-</p>
-</li>
-<li><p><b>(1/31/2026)</b> Our recent work <a href="https://arxiv.org/abs/2510.06481" target=&ldquo;blank&rdquo;>Active Next-Best-View Optimization for Risk-Averse Path Planning</a> was accepted at ICRA 2026!
-</p>
-</li>
-<li><p><b>(1/18/2026)</b> Our invited session on &ldquo;Autonomous Risk-Aware Perception, Planning, and Control&rdquo;, co-organized with Na Li, Ufuk Topcu, Michael M. Zavlanos, and Nader Motee was accepted at ACC 2026!
-</p>
-</li>
-</ul>
 <h2>Selected Talks and Seminars:</h2>
 <ul>
-<li><p>(05/2025) &ldquo;Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping&rdquo; at <a href="https://nescw.org/" target=&ldquo;blank&rdquo;>2nd Northeast Systems and Control Workshop (NESCW)</a>.
+<li><p>(10/2025) &ldquo;Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping&rdquo; at <a href="https://events.udel.edu/event/rgso-cars-seminar-6026" target="_blank" rel="noopener">RGSO-CARS Seminar</a>, University of Delaware.
 </p>
 </li>
 </ul>
 <ul>
-<li><p>(09/2024) &ldquo;Beyond Uncertainty: Risk-Aware Active View Acquisition for Safe Robot Navigation and 3D Scene Understanding with FisherRF&rdquo; at <a href="https://www.umass.edu/robotics/nerc2024" target=&ldquo;blank&rdquo;>NERC 2024</a>.
+<li><p>(07/2025) &ldquo;Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping&rdquo; at <a href="https://sites.google.com/view/he-acc-2025-workshop" target="_blank" rel="noopener">ACC 2025 Workshop: Data-Driven and Risk-Aware Control for Safety-Critical Autonomous Systems</a>.
 </p>
 </li>
 </ul>
 <ul>
-<li><p>(05/2024) &ldquo;Towards Safe Learning and Perception-based Networked Control Systems: A Risk-aware Approach&rdquo; at the <a href="https://www.grasp.upenn.edu/events/grasp-seminar-guangyi-liu/" target=&ldquo;blank&rdquo;>GRASP seminar</a> at UPenn.
+<li><p>(05/2025) &ldquo;Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping&rdquo; at <a href="https://nescw.org/" target="_blank" rel="noopener">2nd Northeast Systems and Control Workshop (NESCW)</a>.
+</p>
+</li>
+</ul>
+<ul>
+<li><p>(09/2024) &ldquo;Beyond Uncertainty: Risk-Aware Active View Acquisition for Safe Robot Navigation and 3D Scene Understanding with FisherRF&rdquo; at <a href="https://www.umass.edu/robotics/nerc2024" target="_blank" rel="noopener">NERC 2024</a>.
+</p>
+</li>
+</ul>
+<ul>
+<li><p>(05/2024) &ldquo;Towards Safe Learning and Perception-based Networked Control Systems: A Risk-aware Approach&rdquo; at the <a href="https://www.grasp.upenn.edu/events/grasp-seminar-guangyi-liu/" target="_blank" rel="noopener">GRASP seminar</a> at UPenn.
 </p>
 </li>
 </ul>
@@ -94,40 +177,15 @@ I served as a workshop organizer in ACC 2023 and organized five invited sessions
 </p>
 </li>
 </ul>
-<h2>Selected Research Areas</h2>
-<table class="imgtable"><tr><td>
-<img src="image/sort.jpg" alt="Photo of Guangyi Liu" width="180px" height="120px" />&nbsp;</td>
-<td align="left"><p><b>Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping</b> (Paper: C13) <br />
-We propose a Distributionally Robust Multi-Agent Reinforcement Learning (DRMARL) framework for destination-to-chute mapping in Amazon Robotics warehouses, designed to handle uncertain and dynamic package induction rates. DRMARL integrates group distributionally robust optimization (DRO) with a contextual bandit-based predictor to improve learning efficiency and ensure robust chute mapping under varying induction conditions.
+<h2>Media</h2>
+<ul>
+<li><p><a href="https://engineering.lehigh.edu/news/article/innovative-algorithms-safer-robot-perception" target="_blank" rel="noopener">&ldquo;Innovative algorithms for safer robot perception&rdquo;</a> interviewed by P.C. Rossin College of Engineering and Applied Science, Lehigh University. 
 </p>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="image/robotic_station.jpeg" alt="Photo of Guangyi Liu" width="180px" height="120px" />&nbsp;</td>
-<td align="left"><p><b>Multi-Objective Reinforcement Learning for Warehouse Optimization and Resource Allocation</b> (Paper: P5) <br />
-We develop a Multi-Objective RL framework for large-scale tote consolidation in human-robot fulfillment centers that balances competing objectives like throughput, space utilization, and capacity constraints. Using best-response versus no-regret game dynamics, our approach learns policies that trade off multiple KPIs without manual weight tuning. We provide theoretical guarantees for extracting feasible policies and demonstrate strong performance on realistic warehouse simulations.
-</p>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="image/raem.gif" alt="Photo of Guangyi Liu" width="180px" height="120px" />&nbsp;</td>
-<td align="left"><p><b>Beyond Uncertainty: Risk-Aware Active View Acquisition for Safe Robot Navigation and 3D Scene Understanding with FisherRF</b> (Paper: C12, C14) <br />
-We introduce a novel approach to enhance robot navigation safety and improve 3D scene understanding by extending beyond conventional uncertainty-based methods.
-</p>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="image/cascade.gif" alt="Photo of Guangyi Liu" width="180px" height="120px" />&nbsp;</td>
-<td align="left"><p><b>Risk Analysis and Mitigation of Cascading Failures in Networked Control Systems</b> (Papers: J1-J2 C3-C6, C8-C9) <br />
-We develop comprehensive frameworks to analyze and mitigate cascading failures across diverse networked control systems, including autonomous vehicle networks and power grids. Our work quantifies how initial failures propagate through networks under communication delays and input uncertainties, revealing fundamental trade-offs between system performance and cascading risk. We introduce data-driven distributionally robust control methods that actively mitigate cascading risks while satisfying probabilistic safety constraints, applicable to multi-agent systems and wide-area control of power networks.
-</p>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="image/classification.jpg" alt="Photo of Guangyi Liu" width="180px" height="120px" />&nbsp;</td>
-<td align="left"><p><b>Robust Analysis of Multi-agent Map Classification with RNN</b> (Papers: C1-C2, P1 - P4) <br />
-For a given stable recurrent neural network (RNN) that is trained to perform a classification task using sequential inputs, we quantify explicit robustness bounds as a function of trainable weight matrices.
-</p>
-</td></tr></table>
+</li>
+</ul>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-03-03 13:03:27 EST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
+Page generated 2026-12-06 14:27:35 EST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
 </div>
 </div>
 </td>

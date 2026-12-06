@@ -4,21 +4,21 @@
 == Journal
 - \[J2\]. *Guangyi Liu*, Christoforos Somarakis, and Nader Motee. 
   [https://ieeexplore.ieee.org/abstract/document/11278085 Risk of Cascading Collisions in Network of Vehicles with Delayed Communication], 
-  /IEEE-TAC/, 2025.
+  /IEEE-TAC/, 2026.
 - \[J1\]. Christoforos Somarakis, *Guangyi Liu*, and Nader Motee. 
-  [https://ieeexplore.ieee.org/document/10171453 Risk of Phase Incoherence in Wide Area Control of Synchronous Power Networks],
+  [https://ieeexplore.ieee.org/document/10171453 Risk of Phase Incoherence in Wide Area Control of Synchronous Power Networks with Time-Delayed and Corrupted Measurements],
   /IEEE-TAC/, 2023.
 
 == Conference Proceedings
-- \[C14\]. Amirhossein Mollaei Khass, *Guangyi Liu*, Vivek Pandey, Wen Jiang, Boshu Lei, Kostas Daniilidis, Nader Motee 
+- \[C14\]. *Guangyi Liu*, Andrea Angiuli, Mirko Ristivojevic, Joseph W. Durham, Michael Caldara, Michael M. Zavlanos. 
+  [https://www.amazon.science/publications/a2iql-adaptive-asymmetric-implicit-q-learning-for-automated-warehouse-consolidation A{{<sup>2</sup>}}IQL: Adaptive Asymmetric Implicit Q Learning for Automated Warehouse Consolidation],
+  /NeurIPS 2026/.
+- \[C13\]. Amirhossein Mollaei Khass, *Guangyi Liu*, Vivek Pandey, Wen Jiang, Boshu Lei, Kostas Daniilidis, Nader Motee 
   [https://arxiv.org/abs/2510.06481 Active Next-Best-View Optimization for Risk-Averse Path Planning],
   /ICRA 2026/.
-- \[C13\]. *Guangyi Liu*, Suzan Iloglu, Michael Caldara, Joseph W. Durham, Michael M. Zavlanos. 
+- \[C12\]. *Guangyi Liu*, Suzan Iloglu, Michael Caldara, Joseph W. Durham, Michael M. Zavlanos. 
   [https://proceedings.mlr.press/v267/liu25ad.html Distributionally Robust Multi-Agent Reinforcement Learning for Dynamic Chute Mapping],
   /ICML 2025/.
-- \[C12\]. *Guangyi Liu*\*, Wen Jiang\*, Boshu Lei\*, Vivek Pandey, Kostas Daniilidis and Nader Motee. (\* equal contribution) 
-  [https://arxiv.org/abs/2403.11396 Beyond Uncertainty: Risk-Aware Active View Acquisition for Safe Robot Navigation and 3D Scene Understanding with FisherRF],
-  /(submitting to RAL)/.
 - \[C11\]. Vivek Pandey\*, Arash Amini\*, *Guangyi Liu*, Ufuk Topcu, Qiyu Sun, Kostas Daniilidis, Nader Motee. (\* equal contribution) 
   [https://ieeexplore.ieee.org/document/10802446 Scalable Networked Feature Selection with Randomized Algorithm for Robot Navigation], 
   /IROS 2024/.
@@ -41,7 +41,7 @@
   [https://ieeexplore.ieee.org/document/9993020 Emergence of Cascading Risk and Role of Spatial Locations of Collisions in Time-Delayed Platoon of Vehicles]. 
   /CDC 2022/.
 - \[C4\]. *Guangyi Liu*, Vivek Pandey, Christoforos Somarakis, and Nader Motee. 
-  [https://ieeexplore.ieee.org/document/10155951 Risk of Cascading Failures in Multi-agent Rendezvous with Communication Time Delay]. 
+  [https://ieeexplore.ieee.org/document/9867755 Risk of Cascading Failures in Multi-agent Rendezvous with Communication Time Delay]. 
   /ACC 2022/.
 - \[C3\]. *Guangyi Liu*, Christoforos Somarakis, and Nader Motee. 
   [https://ieeexplore.ieee.org/document/9683468 Risk of Cascading Failures in Time-Delayed Vehicle Platooning]. 
@@ -53,9 +53,21 @@
   [https://link.springer.com/chapter/10.1007/978-3-030-92790-5_23 Classification-Aware Path Planning of Network of Robots]. 
   /DARS 2021/.
 
-== Preprints
-- \[P5\]. Sikata Sengupta\*, *Guangyi Liu*\*, Omer Gottesman, Joseph W Durham, Michael Kearns, Aaron Roth, Michael Caldara. (\* equal contribution) 
+== Workshop
+- \[W1\]. Sikata Sengupta\*, *Guangyi Liu*\*, Omer Gottesman, Joseph W Durham, Michael Kearns, Aaron Roth, Michael Caldara. (\* equal contribution) 
   [https://arxiv.org/abs/2602.24182 Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers]. 
+  /ICML 2026 Workshop on Reinforcement Learning from World Feedback/.
+
+== Preprints
+- \[P7\]. Amirhossein Mollaei Khass, Vivek Pandey, *Guangyi Liu*, Athanasios Cosse, Emrah Bayrak, Nader Motee. 
+  [https://arxiv.org/abs/2606.04158 Multi-Agent Next-Best-View Optimization for Risk-Averse Planning]. 
+  /arXiv preprint arXiv:2606.04158 (2026)/.
+- \[P6\]. *Guangyi Liu*, Vivek Pandey, Christoforos Somarakis, and Nader Motee. 
+  [https://arxiv.org/abs/2604.06024 Incremental Risk Assessment for Cascading Failures in Large-Scale Multi-Agent Systems]. 
+  /arXiv preprint arXiv:2604.06024 (2026)/.
+- \[P5\]. *Guangyi Liu*\*, Wen Jiang\*, Boshu Lei\*, Vivek Pandey, Kostas Daniilidis and Nader Motee. (\* equal contribution) 
+  [https://arxiv.org/abs/2403.11396 Beyond Uncertainty: Risk-Aware Active View Acquisition for Safe Robot Navigation and 3D Scene Understanding with FisherRF],
+  /arXiv preprint arXiv:2403.11396 (2024)/.
 - \[P4\]. *Guangyi Liu*, Arash Amini, and Nader Motee. 
   Risk of Misclassification in Recurrent Neural Networks.
 - \[P3\]. *Guangyi Liu*, Arash Amini, Martin Takáč, and Nader Motee. 

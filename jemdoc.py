@@ -139,6 +139,7 @@ def standardconf():
   <head>
   <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
   <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   
   [defaultcss]
   <link rel="stylesheet" href="jemdoc.css" type="text/css" />
@@ -676,7 +677,9 @@ def replacelinks(b):
         option = ''
         m1 = m1[1:]
     else:
-        option = ' target="blank"'
+        # Escaped quotes survive the "double quotes" -> &ldquo; pass in br();
+        # unescaped ones produced the malformed target=&ldquo;blank&rdquo;.
+        option = r' target=\"UNDERSCORE65358blank\" rel=\"noopener\"'
 
     if '@' in m1 and not m1.startswith('mailto:') and not \
        m1.startswith('http://'):
@@ -1628,7 +1631,7 @@ def main():
       thisout = outname
 
     infile = io.open(inname, 'rb')
-    outfile = io.open(thisout, 'w')
+    outfile = io.open(thisout, 'w', encoding='utf-8')
 
 #    print(infile.read())
     f = controlstruct(infile, outfile, conf, inname)

@@ -1,0 +1,4 @@
+# CV LaTeX sources live in cv/ with their own local git history; only the
+# compiled PDFs in files/ are published.
+cv/
+__pycache__/

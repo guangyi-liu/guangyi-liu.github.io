@@ -1,0 +1,12 @@
+# GitHub Pages publishing settings.
+# The site is generated locally with jemdoc (see Makefile); GitHub Pages only
+# copies the generated HTML, CSS, images and files/. The entries below keep
+# source and build files off the public website.
+exclude:
+  - "*.jemdoc"
+  - jemdoc.py
+  - MENU
+  - menu.conf
+  - mysite.conf
+  - Makefile
+  - cv/
